@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F7F7FC</color>
+    <color name="die_background">#FFFFFF</color>
+    <color name="die_border">#5B5BD6</color>
+    <color name="text_primary">#202028</color>
+</resources>

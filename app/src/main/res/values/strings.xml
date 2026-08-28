@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Digital Die Roller</string>
+    <string name="title">Digital Die Roller</string>
+    <string name="initial_die_value">?</string>
+    <string name="initial_result">Tap the button to roll a number from 1 to 6.</string>
+    <string name="roll_button">Roll die</string>
+    <string name="roll_button_description">Roll a six-sided die</string>
+    <string name="die_value_description">Current die value</string>
+    <string name="roll_result">You rolled %1$d!</string>
+</resources>
